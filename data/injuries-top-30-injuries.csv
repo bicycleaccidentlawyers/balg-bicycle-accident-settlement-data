@@ -1,0 +1,31 @@
+injury,cases_in_sample,national_estimate,admitted_or_transferred_est,motor_vehicle_mentioned_est,admitted_share,motor_vehicle_share
+Head: internal organ injury,11778,439633,81345,101361,0.185,0.2306
+Face: laceration,6229,213395,6412,24977,0.03,0.117
+Wrist: fracture,4162,150662,9389,13470,0.0623,0.0894
+Shoulder: fracture,3734,150141,14719,18925,0.098,0.126
+Knee: contusion or abrasion,3317,130157,2109,34369,0.0162,0.2641
+Lower arm: fracture,4602,126662,13057,6789,0.1031,0.0536
+Head: concussion,3572,112109,10563,20754,0.0942,0.1851
+Face: contusion or abrasion,2848,102624,3619,16737,0.0353,0.1631
+Upper trunk: fracture,2351,101173,40481,23328,0.4001,0.2306
+Upper trunk: other or not stated,2318,98713,26391,16682,0.2674,0.169
+Upper trunk: contusion or abrasion,2177,95396,2235,17998,0.0234,0.1887
+Lower trunk: other or not stated,2191,81049,6081,23180,0.075,0.286
+Lower trunk: contusion or abrasion,2108,80351,2576,23911,0.0321,0.2976
+Elbow: contusion or abrasion,2046,77761,1423,17134,0.0183,0.2203
+Knee: other or not stated,1901,74500,1461,17787,0.0196,0.2388
+Ankle: strain or sprain,1901,72278,116,9240,0.0016,0.1278
+Face: fracture,1956,69983,18697,14219,0.2672,0.2032
+Elbow: fracture,2013,66805,8232,5650,0.1232,0.0846
+Lower trunk: fracture,1577,65946,47809,18506,0.725,0.2806
+Wrist: strain or sprain,1562,65866,261,4673,0.004,0.0709
+Shoulder: contusion or abrasion,1490,64892,685,15752,0.0106,0.2427
+Head: laceration,1637,63253,3011,10980,0.0476,0.1736
+Shoulder: strain or sprain,1453,62531,414,8860,0.0066,0.1417
+Lower leg: laceration,1613,58922,1002,6100,0.017,0.1035
+Lower leg: fracture,1810,56957,21034,17245,0.3693,0.3028
+Shoulder: other or not stated,1429,56703,1237,16595,0.0218,0.2927
+Lower leg: contusion or abrasion,1564,56701,1133,20781,0.02,0.3665
+Hand: contusion or abrasion,1149,45988,543,7980,0.0118,0.1735
+Mouth: laceration,1483,45752,1224,4032,0.0268,0.0881
+Knee: laceration,1128,45102,1004,3302,0.0223,0.0732

@@ -1,0 +1,3 @@
+group,cases_in_sample,national_estimate,admitted_or_transferred_est,head_injuries_est,brain_injuries_excl_concussion_est,concussions_est,fractures_est,internal_organ_injuries_est,deaths_in_sample,admitted_share,head_injury_share,brain_injury_share,fracture_share
+No motor vehicle mentioned,95650,3557451,346309,534502,338271,91355,881089,361514,44,0.0973,0.1502,0.0951,0.2477
+Motor vehicle mentioned,22064,775612,133514,153790,101361,20754,166520,112770,83,0.1721,0.1983,0.1307,0.2147

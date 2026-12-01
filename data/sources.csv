@@ -1,0 +1,19 @@
+status,source,coverage_in_this_dataset,method_or_reason,url
+Included,"CPSC NEISS annual files, 2015-2024","3,514,710 emergency visit records read; 117,714 bicycle cases kept",Yearly public files; product codes 5040 and 5033; narrative keyword flags,https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data
+Included,"CPSC NEISS e-bike cases, 2021-2024","2024: 1,290 cases (product code 5045). 2021-2023: keyword count inside product code 3215",Same yearly files,https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data
+Included,"NHTSA FARS, 2015-2024","9,535 cyclists killed, with crash type, vehicle and location","Yearly national CSV archives; person, crash, vehicle, crash-type and safety-equipment files joined",https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/
+Included (2021 only),NHTSA CRSS,"2021: 1,820 sampled cyclists. 2020 and 2022-2024 not yet processed",Yearly national CSV archive; cyclist person records with national weights and crash typing,https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/CRSS/
+Included,"North Carolina DOT non-motorist crashes, 2007-2025","17,708 bicycle crashes with analyst-coded crash type",State map service query,https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/NCDOT_NonMotoristCrashes/FeatureServer/0
+Included (summary tables),"NYC Motor Vehicle Collisions, person and crash tables","83,212 cyclist records, 2012-2026",Aggregate queries on the open data API,https://data.cityofnewyork.us/d/f55k-p6yu
+Included (summary tables),"Chicago Traffic Crashes, people and crash tables","20,043 cyclist records, 2015-2026",Aggregate queries on the open data API,https://data.cityofchicago.org/d/u6pd-qa9d
+Included (totals only),City of Austin crash data,"Yearly crashes, deaths and serious injuries, 2010-2026",One aggregate query,https://data.austintexas.gov/d/y2wy-tgr5
+Included (totals only),"Washington, DC crashes","7,872 crashes involving a bicycle",One aggregate query; date range of the file not confirmed,https://opendata.dc.gov
+Not included,California TIMS / CCRS,,Needs an account,https://tims.berkeley.edu
+Not included,Texas CRIS,,Public query tool needs an interactive session,https://cris.dot.state.tx.us/public/Query/app/home
+Not included,San Francisco traffic crashes,,Automated request failed,https://data.sfgov.org
+Not included,Boston Vision Zero crash records,,Automated request failed,https://data.boston.gov
+Not included,Seattle collisions,,Service address not found,https://data.seattle.gov
+Not included,Los Angeles traffic collisions,,Bicycle crashes are marked only by internal codes,https://data.lacity.org/d/d5tf-ez2w
+Not included,"Other state crash portals (Florida, Massachusetts, Pennsylvania, Colorado, Washington, Arizona)",,Each needs its own tool or account,
+Not included,"Hospital discharge and trauma registry data (HCUP, NTDB)",,Paid or restricted,https://hcup-us.ahrq.gov
+Not included,Bicycle settlements and verdicts,,No open dataset exists,

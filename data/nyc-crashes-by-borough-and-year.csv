@@ -1,0 +1,61 @@
+borough,year,crashes,cyclists_injured,cyclists_killed
+Bronx,2016,360,364,1
+Bronx,2017,323,325,1
+Bronx,2018,351,356,1
+Bronx,2019,385,392,0
+Bronx,2020,592,615,5
+Bronx,2021,411,414,3
+Bronx,2022,402,409,4
+Bronx,2023,388,395,3
+Bronx,2024,445,451,4
+Bronx,2025,461,466,1
+Brooklyn,2016,1447,1452,6
+Brooklyn,2017,1296,1300,7
+Brooklyn,2018,1364,1368,2
+Brooklyn,2019,1398,1396,13
+Brooklyn,2020,1532,1553,10
+Brooklyn,2021,1361,1373,2
+Brooklyn,2022,1402,1427,4
+Brooklyn,2023,1479,1493,9
+Brooklyn,2024,1475,1487,8
+Brooklyn,2025,1452,1469,2
+Manhattan,2016,1107,1109,3
+Manhattan,2017,975,974,8
+Manhattan,2018,997,1005,2
+Manhattan,2019,1029,1032,2
+Manhattan,2020,950,958,5
+Manhattan,2021,1008,1022,3
+Manhattan,2022,1163,1173,2
+Manhattan,2023,1238,1251,6
+Manhattan,2024,1315,1332,1
+Manhattan,2025,1542,1565,5
+Queens,2016,683,691,1
+Queens,2017,702,703,4
+Queens,2018,616,625,1
+Queens,2019,713,721,5
+Queens,2020,849,857,1
+Queens,2021,704,707,2
+Queens,2022,644,651,1
+Queens,2023,730,732,5
+Queens,2024,778,788,4
+Queens,2025,883,896,2
+Staten Island,2016,47,46,1
+Staten Island,2017,49,49,0
+Staten Island,2018,38,39,0
+Staten Island,2019,41,40,1
+Staten Island,2020,49,49,0
+Staten Island,2021,59,59,0
+Staten Island,2022,38,39,0
+Staten Island,2023,51,50,1
+Staten Island,2024,68,70,0
+Staten Island,2025,52,53,0
+(borough not recorded),2016,1301,1313,6
+(borough not recorded),2017,1520,1538,7
+(borough not recorded),2018,1328,1332,4
+(borough not recorded),2019,1397,1404,10
+(borough not recorded),2020,1510,1544,8
+(borough not recorded),2021,1358,1386,9
+(borough not recorded),2022,1310,1328,8
+(borough not recorded),2023,1239,1257,7
+(borough not recorded),2024,1003,1021,5
+(borough not recorded),2025,124,125,0

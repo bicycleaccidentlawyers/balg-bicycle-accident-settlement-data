@@ -1,0 +1,4 @@
+group,cases_in_sample,national_estimate,head_injuries_est,brain_injuries_excl_concussion_est,concussions_est,admitted_or_transferred_est,motor_vehicle_mentioned_est,head_injury_share,brain_injury_share,admitted_share
+Helmet not mentioned,94184,3521919,451725,289545,63393,343295,541796,0.1283,0.0822,0.0975
+Helmet worn noted,12704,452853,107045,68523,27070,79926,104852,0.2364,0.1513,0.1765
+No helmet noted,10826,358291,129522,81564,21646,56602,128963,0.3615,0.2276,0.158

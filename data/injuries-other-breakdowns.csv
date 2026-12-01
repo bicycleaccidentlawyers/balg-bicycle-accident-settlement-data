@@ -1,0 +1,27 @@
+breakdown,category,cases_in_sample,national_estimate,motor_vehicle_mentioned_est,share,motor_vehicle_share
+Disposition (what happened after treatment),Treated and released,100989,3726167,609382,0.8599,
+Disposition (what happened after treatment),Treated and admitted,12126,414374,122886,0.0956,
+Disposition (what happened after treatment),Left without being seen,2543,96601,22752,0.0223,
+Disposition (what happened after treatment),Treated and transferred,1188,65449,10628,0.0151,
+Disposition (what happened after treatment),Held for observation,738,25356,7039,0.0059,
+Disposition (what happened after treatment),Died,127,4918,2925,0.0011,
+Disposition (what happened after treatment),Unknown,3,198,0,0.0,
+Place where the injury happened,Street or highway,41970,1700570,682215,0.3925,0.4012
+Place where the injury happened,Not recorded,49823,1627749,53436,0.3757,0.0328
+Place where the injury happened,Other public property,10319,373740,27660,0.0863,0.074
+Place where the injury happened,Home,8420,349057,9807,0.0806,0.0281
+Place where the injury happened,Place of recreation or sports,6602,265581,1497,0.0613,0.0056
+Place where the injury happened,School,539,14813,810,0.0034,0.0547
+Place where the injury happened,Industrial place,23,771,89,0.0002,0.1154
+Place where the injury happened,Farm or ranch,16,711,97,0.0002,0.1364
+Place where the injury happened,Mobile home,2,71,0,0.0,0
+Sex,Male,87557,3199912,637211,0.7385,
+Sex,Female,30133,1132270,138091,0.2613,
+Sex,Not recorded,24,881,310,0.0002,
+Other narrative flags,"Narrative mentions a door (possible dooring), 2015-2024",824,23142,,,
+Other narrative flags,"Alcohol recorded, 2019",411,18761,,,
+Other narrative flags,"Alcohol recorded, 2020",400,16539,,,
+Other narrative flags,"Alcohol recorded, 2021",384,16568,,,
+Other narrative flags,"Alcohol recorded, 2022",300,14249,,,
+Other narrative flags,"Alcohol recorded, 2023",378,16414,,,
+Other narrative flags,"Alcohol recorded, 2024",371,16983,,,

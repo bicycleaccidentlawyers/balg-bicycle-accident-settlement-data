@@ -1,0 +1,61 @@
+breakdown,category,crashes,share
+Cyclist injury severity,B: Suspected Minor Injury,7322,0.4135
+Cyclist injury severity,C: Possible Injury,6320,0.3569
+Cyclist injury severity,O: No Injury,1705,0.0963
+Cyclist injury severity,A: Suspected Serious Injury,1118,0.0631
+Cyclist injury severity,Unknown Injury,769,0.0434
+Cyclist injury severity,K: Killed,474,0.0268
+Hour of crash,0,179,0.0101
+Hour of crash,1,127,0.0072
+Hour of crash,2,94,0.0053
+Hour of crash,3,57,0.0032
+Hour of crash,4,70,0.004
+Hour of crash,5,154,0.0087
+Hour of crash,6,365,0.0206
+Hour of crash,7,582,0.0329
+Hour of crash,8,627,0.0354
+Hour of crash,9,640,0.0361
+Hour of crash,10,713,0.0403
+Hour of crash,11,877,0.0495
+Hour of crash,12,997,0.0563
+Hour of crash,13,1034,0.0584
+Hour of crash,14,1153,0.0651
+Hour of crash,15,1341,0.0757
+Hour of crash,16,1586,0.0896
+Hour of crash,17,1832,0.1035
+Hour of crash,18,1577,0.0891
+Hour of crash,19,1243,0.0702
+Hour of crash,20,959,0.0542
+Hour of crash,21,707,0.0399
+Hour of crash,22,458,0.0259
+Hour of crash,23,336,0.019
+Counties with the most crashes,Mecklenburg,2513,
+Counties with the most crashes,Wake,2111,
+Counties with the most crashes,New Hanover,1195,
+Counties with the most crashes,Guilford,1071,
+Counties with the most crashes,Durham,775,
+Counties with the most crashes,Cumberland,602,
+Counties with the most crashes,Buncombe,521,
+Counties with the most crashes,Forsyth,474,
+Counties with the most crashes,Pitt,417,
+Counties with the most crashes,Orange,417,
+Counties with the most crashes,Gaston,405,
+Counties with the most crashes,Dare,358,
+Counties with the most crashes,Onslow,340,
+Counties with the most crashes,Robeson,321,
+Counties with the most crashes,Craven,267,
+Cities with the most crashes,None - Rural Crash,3715,
+Cities with the most crashes,Charlotte,2264,
+Cities with the most crashes,Raleigh,1409,
+Cities with the most crashes,Wilmington,905,
+Cities with the most crashes,Durham,727,
+Cities with the most crashes,Greensboro,713,
+Cities with the most crashes,Fayetteville,455,
+Cities with the most crashes,Asheville,396,
+Cities with the most crashes,Winston-Salem,357,
+Cities with the most crashes,Greenville,285,
+Cities with the most crashes,Cary,270,
+Cities with the most crashes,Rocky Mount,260,
+Cities with the most crashes,High Point,243,
+Cities with the most crashes,Chapel Hill,237,
+Cities with the most crashes,Gastonia,227,

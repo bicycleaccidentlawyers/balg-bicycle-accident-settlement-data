@@ -1,0 +1,97 @@
+breakdown,category,crashes,killed,serious_injury,minor_injury,possible_injury,no_injury,unknown,killed_or_seriously_injured_share,share_of_all_crashes
+Year,2007,1074,18,71,462,381,89,53,0.0829,0.0607
+Year,2008,1046,30,49,429,402,98,38,0.0755,0.0591
+Year,2009,878,17,50,376,343,69,23,0.0763,0.0496
+Year,2010,992,20,48,453,350,94,27,0.0685,0.056
+Year,2011,1017,22,58,395,408,89,45,0.0787,0.0574
+Year,2012,1074,28,42,445,439,80,40,0.0652,0.0607
+Year,2013,998,24,37,374,408,116,39,0.0611,0.0564
+Year,2014,938,18,41,388,376,76,39,0.0629,0.053
+Year,2015,994,23,36,413,378,95,49,0.0594,0.0561
+Year,2016,921,16,43,361,350,90,61,0.0641,0.052
+Year,2017,956,31,59,402,344,84,36,0.0941,0.054
+Year,2018,867,18,70,353,300,95,31,0.1015,0.049
+Year,2019,888,20,59,359,336,79,35,0.089,0.0501
+Year,2020,747,28,74,306,220,75,44,0.1365,0.0422
+Year,2021,736,23,64,309,219,78,43,0.1182,0.0416
+Year,2022,766,22,62,330,221,77,54,0.1097,0.0433
+Year,2023,878,43,81,366,267,86,35,0.1412,0.0496
+Year,2024,986,39,80,409,294,122,42,0.1207,0.0557
+Year,2025,952,34,94,392,284,113,35,0.1345,0.0538
+Crash location,Intersection,8240,88,395,3390,3186,791,390,0.0586,0.4653
+Crash location,Non-Intersection,8104,362,650,3369,2669,746,308,0.1249,0.4576
+Crash location,Intersection-Related,1341,24,73,554,457,164,69,0.0723,0.0757
+Crash location,Unknown,23,0,0,9,8,4,2,0,0.0013
+Hit-and-run,No,14774,399,952,6168,5329,1402,524,0.0914,0.8344
+Hit-and-run,Yes,2933,75,166,1154,991,303,244,0.0822,0.1656
+Light condition,Daylight,12833,198,683,5377,4734,1301,540,0.0687,0.7247
+Light condition,Dark - Lighted Roadway,2226,67,154,906,768,209,122,0.0993,0.1257
+Light condition,Dark - Roadway Not Lighted,1760,178,215,720,473,114,60,0.2233,0.0994
+Light condition,Dusk,564,21,47,188,226,56,26,0.1206,0.0319
+Light condition,Dawn,225,6,13,95,79,19,13,0.0844,0.0127
+Light condition,Dark - Unknown Lighting,66,2,2,20,32,4,6,0.0606,0.0037
+Light condition,Unknown / Other,34,2,4,16,8,2,2,0.1765,0.0019
+Urban or rural,Urban,13215,223,599,5355,5016,1366,656,0.0622,0.7463
+Urban or rural,Rural,4492,251,519,1967,1304,338,113,0.1714,0.2537
+Driver vehicle type,Passenger Car,8903,191,503,3637,3297,871,404,0.078,0.5101
+Driver vehicle type,Sport Utility,3348,98,216,1414,1185,307,128,0.0938,0.1918
+Driver vehicle type,Pickup,2292,92,196,992,760,184,68,0.1257,0.1313
+Driver vehicle type,Unknown,1408,30,84,568,497,137,92,0.081,0.0807
+Driver vehicle type,Van,798,23,49,343,288,62,33,0.0902,0.0457
+Driver vehicle type,"Light Truck (Mini-Van, Panel)",232,6,20,83,85,29,9,0.1121,0.0133
+Driver vehicle type,"Single Unit Truck (2-Axle, 6-Tire)",126,8,17,49,38,8,6,0.1984,0.0072
+Driver vehicle type,Motorcycle,87,1,4,46,17,13,6,0.0575,0.005
+Driver vehicle type,Police,70,0,3,15,24,27,1,0.0429,0.004
+Driver vehicle type,Tractor/Semi-Trailer,46,10,2,14,18,1,1,0.2609,0.0026
+Driver vehicle type,Truck/Trailer,40,3,5,21,5,4,2,0.2,0.0023
+Driver vehicle type,Single Unit Truck (3 Or More Axles),39,4,5,21,8,1,0,0.2308,0.0022
+Driver vehicle type,Commercial Bus,37,1,0,16,9,11,0,0.027,0.0021
+Driver vehicle type,School Bus,29,2,1,11,12,3,0,0.1034,0.0017
+Cyclist position,Travel Lane,9015,285,648,3938,3048,790,306,0.1035,0.5095
+Cyclist position,Sidewalk / Crosswalk / Driveway Crossing,2641,7,56,896,1261,310,111,0.0239,0.1493
+Cyclist position,Travel Lane - Outside Crosswalk,2475,114,239,1026,692,232,172,0.1426,0.1399
+Cyclist position,Bike Lane / Paved Shoulder / Parking Lane,1107,31,69,477,386,97,47,0.0903,0.0626
+Cyclist position,Travel Lane - In Crosswalk,895,7,34,344,340,102,68,0.0458,0.0506
+Cyclist position,Unknown,637,10,29,227,262,75,34,0.0612,0.036
+Cyclist position,Driveway / Alley,263,4,25,131,71,27,5,0.1103,0.0149
+Cyclist position,Non-Roadway,237,7,7,108,89,22,4,0.0591,0.0134
+Cyclist position,Sidewalk / Shared Use Path / Driveway Crossing,225,1,3,72,101,33,15,0.0178,0.0127
+Cyclist position,Other,103,3,3,53,31,8,5,0.0583,0.0058
+Cyclist position,Multi-use Path,97,2,4,48,34,8,1,0.0619,0.0055
+Cyclist direction,With Traffic,11382,369,840,5005,3721,1015,432,0.1062,0.6428
+Cyclist direction,Facing Traffic,4651,58,184,1612,2022,516,259,0.052,0.2626
+Cyclist direction,Not Applicable,1167,34,75,503,385,126,44,0.0934,0.0659
+Cyclist direction,Unknown,508,13,19,202,192,48,34,0.063,0.0287
+Cyclist age,0-15,2853,27,157,1270,1049,287,63,0.0645,0.1611
+Cyclist age,16-24,3589,52,193,1446,1443,395,60,0.0683,0.2027
+Cyclist age,25-34,2723,64,141,1151,1037,287,43,0.0753,0.1538
+Cyclist age,35-44,2244,64,173,939,793,239,36,0.1056,0.1267
+Cyclist age,45-54,2642,95,203,1124,953,226,41,0.1128,0.1492
+Cyclist age,55-64,2109,108,153,913,732,175,28,0.1238,0.1191
+Cyclist age,65+,945,61,90,434,271,78,11,0.1598,0.0534
+Cyclist age,Unknown,603,3,8,45,42,18,487,0.0182,0.0341
+Cyclist sex,Male,14601,424,940,6189,5308,1502,238,0.0934,0.8245
+Cyclist sex,Female,2574,49,177,1123,994,193,38,0.0878,0.1454
+Cyclist sex,Unknown,533,1,1,10,18,10,493,0.0038,0.0301
+Speed limit,30 - 35 MPH,5583,65,230,2342,2194,561,191,0.0528,0.3178
+Speed limit,40 - 45 MPH,3090,105,245,1334,1069,238,99,0.1133,0.1759
+Speed limit,20 - 25 MPH,2325,13,80,983,899,245,105,0.04,0.1323
+Speed limit,50 - 55 MPH,1554,143,219,661,413,92,26,0.2329,0.0885
+Speed limit,35,1505,20,98,564,530,158,135,0.0784,0.0857
+Speed limit,45,934,45,108,397,250,85,49,0.1638,0.0532
+Speed limit,Unknown,836,9,37,301,312,116,61,0.055,0.0476
+Speed limit,25,648,2,18,292,222,70,44,0.0309,0.0369
+Speed limit,5 - 15 MPH,498,1,8,166,229,75,19,0.0181,0.0283
+Speed limit,55,322,47,56,121,68,19,11,0.3199,0.0183
+Speed limit,20,110,2,2,43,40,12,11,0.0364,0.0063
+Speed limit,15,64,0,0,26,21,12,5,0,0.0036
+Speed limit,50,51,7,8,21,11,2,2,0.2941,0.0029
+Speed limit,40,49,2,4,16,17,4,6,0.1224,0.0028
+Ambulance called,Yes,11492,421,1048,5552,3967,330,174,0.1278,0.649
+Ambulance called,No,6216,53,70,1770,2353,1375,595,0.0198,0.351
+Traffic control,No Control Present,7355,240,459,3080,2514,738,324,0.095,0.4214
+Traffic control,Stop Sign,3722,43,178,1511,1476,367,147,0.0594,0.2132
+Traffic control,Stop And Go Signal,3550,40,144,1392,1419,359,196,0.0518,0.2034
+Traffic control,"Double Yellow Line, No Passing Zone",2228,133,282,1015,595,161,42,0.1863,0.1276
+Traffic control,Unknown / Missing,481,17,30,179,173,41,41,0.0977,0.0276
+Traffic control,Yield Sign,119,0,6,49,49,13,2,0.0504,0.0068

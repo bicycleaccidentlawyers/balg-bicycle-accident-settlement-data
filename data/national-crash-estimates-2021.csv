@@ -1,0 +1,52 @@
+breakdown,category,sample_cases,national_estimate,killed_est,serious_injury_est,minor_injury_est,possible_injury_est,no_injury_est,unknown_est,killed_or_serious_share_est
+All cyclists,2021,1820,45842,849,5014,21075,14348,2892,1664,0.1279
+Crash group,Crossing Paths - Other Circumstances,277,7166,96,505,3276,2499,555,236,0.0839
+Crash group,Motorist Left Turn / Merge,170,4266,25,379,2324,1523,15,0,0.0947
+Crash group,Bicyclist Failed to Yield - Signalized Intersection,156,3871,32,438,1775,1073,447,106,0.1214
+Crash group,Motorist Overtaking Bicyclist,160,3677,218,825,1652,908,28,46,0.2837
+Crash group,Motorist Failed to Yield - Sign-Controlled Intersection,146,3466,0,138,1883,1217,199,28,0.0398
+Crash group,Motorist Right Turn / Merge,132,3212,0,339,1526,1095,252,0,0.1055
+Crash group,Bicyclist Failed to Yield - Sign-Controlled Intersection,114,2742,129,378,1562,597,27,49,0.1849
+Crash group,Motorist Failed to Yield - Midblock,107,2730,0,63,1347,1083,0,237,0.0231
+Crash group,Parallel Paths - Other Circumstances,92,2492,96,218,900,766,0,512,0.126
+Crash group,Motorist Failed to Yield - Signalized Intersection,90,2393,0,248,954,721,234,235,0.1036
+Crash group,Bicyclist Failed to Yield - Midblock,83,2260,122,354,799,548,437,0,0.2106
+Crash group,Loss of Control / Turning Error,89,2115,0,245,786,854,16,214,0.1158
+Crash group,Bicyclist Left Turn / Merge,66,1841,0,353,798,507,183,0,0.1917
+Crash group,Other / Unknown - Insufficient Details,37,1089,76,242,370,166,234,0,0.292
+Crash group,Wrong-Way / Wrong-Side,32,697,0,105,441,151,0,0,0.1506
+Crash group,Backing Vehicle,19,688,0,43,221,160,264,0,0.0625
+Crash group,Bicyclist Overtaking Motorist,19,380,0,0,166,213,0,0,0
+Crash group,Other / Unusual Circumstances,11,277,27,43,72,135,0,0,0.2527
+Crash group,Parking / Bus-Related,12,266,0,46,160,61,0,0,0.1729
+Crash group,Bicyclist Right Turn / Merge,8,213,28,53,62,69,0,0,0.3803
+Crash location,At Intersection,1095,27235,310,2736,13137,8712,1515,825,0.1118
+Crash location,Not At Intersection,581,14982,524,2038,6464,4324,913,720,0.171
+Crash location,Intersection-Related,142,3582,15,213,1474,1298,464,119,0.0637
+Crash location,Unknown,2,43,0,28,0,15,0,0,0.6512
+Cyclist position,Travel Lane,985,24629,600,3385,11000,7886,1134,624,0.1618
+Cyclist position,Sidewalk / Crosswalk / Driveway Access,670,16673,138,1135,8141,5279,1271,709,0.0764
+Cyclist position,Bicycle Lane / Paved Shoulder / Parking Lane,150,3962,111,438,1741,1089,252,331,0.1386
+Cyclist position,Unknown,10,453,0,57,82,80,234,0,0.1258
+Cyclist position,Other,5,125,0,0,111,14,0,0,0
+Cyclist direction,With Traffic,1042,27082,495,3240,12249,8046,1884,1168,0.1379
+Cyclist direction,Facing Traffic,504,12582,118,881,5987,4375,745,475,0.0794
+Cyclist direction,Not applicable,179,3940,107,565,1902,1337,28,0,0.1706
+Cyclist direction,Unknown,95,2238,128,328,937,590,234,20,0.2038
+Light condition,Daylight,1325,34200,347,3078,16306,10536,2555,1377,0.1001
+Light condition,Dark - Lighted,315,7239,202,1022,2963,2789,264,0,0.1691
+Light condition,Dark - Not Lighted,88,2416,280,601,831,360,56,287,0.3647
+Light condition,Dusk,64,1416,20,239,704,437,16,0,0.1829
+Light condition,Dawn,11,239,0,57,100,82,0,0,0.2385
+Light condition,Dark - Unknown Lighting,11,207,0,18,101,88,0,0,0.087
+Light condition,Unknown / not reported,6,125,0,0,69,55,0,0,0
+Cyclist age,0-15,262,6366,42,583,3712,1761,232,37,0.0982
+Cyclist age,16-24,325,8184,47,785,3636,2703,711,302,0.1017
+Cyclist age,25-34,276,5858,96,643,2889,2201,0,29,0.1262
+Cyclist age,35-44,252,6164,177,821,2593,2165,377,31,0.1619
+Cyclist age,45-54,193,5162,114,634,2666,1748,0,0,0.1449
+Cyclist age,55-64,247,6570,182,809,2914,1760,668,237,0.1508
+Cyclist age,65+,135,3681,88,520,1438,1058,484,93,0.1652
+Cyclist age,Unknown,130,3857,103,220,1227,952,420,935,0.0837
+Hit-and-run,No,1505,38466,618,4111,17650,12055,2429,1604,0.1229
+Hit-and-run,Yes,315,7375,231,904,3425,2293,463,60,0.1539

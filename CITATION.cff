@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Bicycle Accident Injury and Crash Dataset"
+abstract: "Summary tables on US bicycle accident injuries and crashes: 4,333,063 estimated emergency department visits (2015-2024), 9,535 cyclists killed (2015-2024), 17,708 North Carolina crashes with crash type (2007-2025), and city crash records for New York City, Chicago, Austin and Washington, DC."
+authors:
+  - name: "Bicycle Accident Lawyers Group"
+    website: "https://bicycleaccidentlawyers.com/"
+version: "2026.12.01"
+date-released: "2026-12-01"
+url: "https://bicycleaccidentlawyers.com/"
+license: CC-BY-4.0
+keywords:
+  - bicycle accident
+  - cyclist injuries
+  - bicycle crash
+  - e-bike
+  - traffic fatalities
+  - open data

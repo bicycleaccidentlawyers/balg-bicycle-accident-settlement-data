@@ -1,0 +1,1660 @@
+{
+  "name": "bicycle-accident-injury-and-crash-dataset",
+  "title": "Bicycle Accident Injury and Crash Dataset",
+  "version": "2026.12.01",
+  "created": "2026-11-30",
+  "description": "Summary tables on US bicycle accident injuries and crashes: 4,333,063 estimated emergency department visits (2015-2024), 9,535 cyclists killed (2015-2024), 17,708 North Carolina crashes with crash type (2007-2025), and city crash records for New York City, Chicago, Austin and Washington, DC.",
+  "homepage": "https://bicycleaccidentlawyers.com/",
+  "keywords": [
+    "bicycle accident",
+    "cyclist injuries",
+    "bicycle crash",
+    "e-bike",
+    "traffic fatalities",
+    "NEISS",
+    "FARS",
+    "open data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Bicycle Accident Lawyers Group",
+      "path": "https://bicycleaccidentlawyers.com/",
+      "role": "publisher"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+      "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+    },
+    {
+      "title": "NHTSA Fatality Analysis Reporting System (FARS), 2015-2024",
+      "path": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+    },
+    {
+      "title": "NCDOT Non-Motorist Crashes (pedestrian and bicyclist crash data), 2007-2025",
+      "path": "https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/NCDOT_NonMotoristCrashes/FeatureServer/0"
+    },
+    {
+      "title": "NYC Open Data, Motor Vehicle Collisions - Person and Crashes",
+      "path": "https://data.cityofnewyork.us/d/f55k-p6yu"
+    },
+    {
+      "title": "Chicago Data Portal, Traffic Crashes - People and Crashes",
+      "path": "https://data.cityofchicago.org/d/u6pd-qa9d"
+    },
+    {
+      "title": "City of Austin Open Data, crash report data",
+      "path": "https://data.austintexas.gov/d/y2wy-tgr5"
+    },
+    {
+      "title": "DC GIS, Crashes in DC",
+      "path": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Safety_WebMercator/MapServer/24"
+    },
+    {
+      "title": "NHTSA Crash Report Sampling System (CRSS), 2021",
+      "path": "https://www.nhtsa.gov/crash-data-systems/crash-report-sampling-system"
+    }
+  ],
+  "resources": [
+    {
+      "name": "injuries-by-year",
+      "path": "data/injuries-by-year.csv",
+      "format": "csv",
+      "description": "Bicycle injuries treated in US emergency departments, by year, 2015-2024. Product codes 5040 (bicycles) and 5033 (mountain or all-terrain bicycles). Estimates are sums of NEISS national weights. Motor vehicle and helmet flags come from keyword rules applied to the case narrative.",
+      "sources": [
+        {
+          "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+          "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "cases_in_sample",
+            "type": "integer",
+            "description": "Hospital records in the NEISS sample behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "motor_vehicle_mentioned_est",
+            "type": "integer",
+            "description": "Estimated visits where the hospital narrative mentions a motor vehicle (keyword rule)"
+          },
+          {
+            "name": "admitted_or_transferred_est",
+            "type": "integer",
+            "description": "Estimated visits where the patient was admitted or transferred to another hospital"
+          },
+          {
+            "name": "deaths_in_sample",
+            "type": "integer",
+            "description": "Sample records with disposition \"died\" (not weighted)"
+          },
+          {
+            "name": "head_injuries_est",
+            "type": "integer",
+            "description": "Estimated visits with head as the primary body part"
+          },
+          {
+            "name": "fractures_est",
+            "type": "integer",
+            "description": "Estimated visits with fracture as the primary diagnosis"
+          },
+          {
+            "name": "helmet_worn_noted_est",
+            "type": "integer",
+            "description": "Estimated visits where the narrative says a helmet was worn"
+          },
+          {
+            "name": "no_helmet_noted_est",
+            "type": "integer",
+            "description": "Estimated visits where the narrative says no helmet was worn"
+          },
+          {
+            "name": "mountain_bikes_est",
+            "type": "integer",
+            "description": "Estimated visits coded mountain or all-terrain bicycle (product code 5033)"
+          },
+          {
+            "name": "motor_vehicle_share",
+            "type": "number",
+            "description": "Motor vehicle share"
+          },
+          {
+            "name": "admitted_share",
+            "type": "number",
+            "description": "Admitted share"
+          },
+          {
+            "name": "head_injury_share",
+            "type": "number",
+            "description": "Head injury share"
+          },
+          {
+            "name": "fracture_share",
+            "type": "number",
+            "description": "Fracture share"
+          }
+        ]
+      }
+    },
+    {
+      "name": "injuries-by-body-part",
+      "path": "data/injuries-by-body-part.csv",
+      "format": "csv",
+      "description": "Bicycle injuries by primary body part, 2015-2024 combined. Primary body part recorded for each visit.",
+      "sources": [
+        {
+          "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+          "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "body_part",
+            "type": "string",
+            "description": "Body part"
+          },
+          {
+            "name": "cases_in_sample",
+            "type": "integer",
+            "description": "Hospital records in the NEISS sample behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "motor_vehicle_mentioned_est",
+            "type": "integer",
+            "description": "Estimated visits where the hospital narrative mentions a motor vehicle (keyword rule)"
+          },
+          {
+            "name": "admitted_or_transferred_est",
+            "type": "integer",
+            "description": "Estimated visits where the patient was admitted or transferred to another hospital"
+          },
+          {
+            "name": "admitted_motor_vehicle_cases_est",
+            "type": "integer",
+            "description": "Estimated admitted or transferred visits among motor vehicle cases"
+          },
+          {
+            "name": "share_of_all_injuries",
+            "type": "number",
+            "description": "Share of all injuries"
+          },
+          {
+            "name": "motor_vehicle_share",
+            "type": "number",
+            "description": "Motor vehicle share"
+          },
+          {
+            "name": "admitted_share",
+            "type": "number",
+            "description": "Admitted share"
+          },
+          {
+            "name": "admitted_share_motor_vehicle_cases",
+            "type": "number",
+            "description": "Admitted share, motor vehicle cases"
+          }
+        ]
+      }
+    },
+    {
+      "name": "injuries-by-diagnosis",
+      "path": "data/injuries-by-diagnosis.csv",
+      "format": "csv",
+      "description": "Bicycle injuries by primary diagnosis (top 20), 2015-2024 combined. Internal organ injury to the head is how NEISS records brain injuries other than concussion.",
+      "sources": [
+        {
+          "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+          "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "diagnosis",
+            "type": "string",
+            "description": "Diagnosis"
+          },
+          {
+            "name": "cases_in_sample",
+            "type": "integer",
+            "description": "Hospital records in the NEISS sample behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "motor_vehicle_mentioned_est",
+            "type": "integer",
+            "description": "Estimated visits where the hospital narrative mentions a motor vehicle (keyword rule)"
+          },
+          {
+            "name": "admitted_or_transferred_est",
+            "type": "integer",
+            "description": "Estimated visits where the patient was admitted or transferred to another hospital"
+          },
+          {
+            "name": "admitted_motor_vehicle_cases_est",
+            "type": "integer",
+            "description": "Estimated admitted or transferred visits among motor vehicle cases"
+          },
+          {
+            "name": "share_of_all_injuries",
+            "type": "number",
+            "description": "Share of all injuries"
+          },
+          {
+            "name": "motor_vehicle_share",
+            "type": "number",
+            "description": "Motor vehicle share"
+          },
+          {
+            "name": "admitted_share",
+            "type": "number",
+            "description": "Admitted share"
+          },
+          {
+            "name": "admitted_share_motor_vehicle_cases",
+            "type": "number",
+            "description": "Admitted share, motor vehicle cases"
+          }
+        ]
+      }
+    },
+    {
+      "name": "injuries-top-30-injuries",
+      "path": "data/injuries-top-30-injuries.csv",
+      "format": "csv",
+      "description": "The 30 most common injuries (body part and diagnosis together), 2015-2024 combined.",
+      "sources": [
+        {
+          "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+          "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "injury",
+            "type": "string",
+            "description": "Injury"
+          },
+          {
+            "name": "cases_in_sample",
+            "type": "integer",
+            "description": "Hospital records in the NEISS sample behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "admitted_or_transferred_est",
+            "type": "integer",
+            "description": "Estimated visits where the patient was admitted or transferred to another hospital"
+          },
+          {
+            "name": "motor_vehicle_mentioned_est",
+            "type": "integer",
+            "description": "Estimated visits where the hospital narrative mentions a motor vehicle (keyword rule)"
+          },
+          {
+            "name": "admitted_share",
+            "type": "number",
+            "description": "Admitted share"
+          },
+          {
+            "name": "motor_vehicle_share",
+            "type": "number",
+            "description": "Motor vehicle share"
+          }
+        ]
+      }
+    },
+    {
+      "name": "injuries-by-age",
+      "path": "data/injuries-by-age.csv",
+      "format": "csv",
+      "description": "Bicycle injuries by age group, 2015-2024 combined.",
+      "sources": [
+        {
+          "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+          "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "age_group",
+            "type": "string",
+            "description": "Age group"
+          },
+          {
+            "name": "cases_in_sample",
+            "type": "integer",
+            "description": "Hospital records in the NEISS sample behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "motor_vehicle_mentioned_est",
+            "type": "integer",
+            "description": "Estimated visits where the hospital narrative mentions a motor vehicle (keyword rule)"
+          },
+          {
+            "name": "admitted_or_transferred_est",
+            "type": "integer",
+            "description": "Estimated visits where the patient was admitted or transferred to another hospital"
+          },
+          {
+            "name": "head_injuries_est",
+            "type": "integer",
+            "description": "Estimated visits with head as the primary body part"
+          },
+          {
+            "name": "fractures_est",
+            "type": "integer",
+            "description": "Estimated visits with fracture as the primary diagnosis"
+          },
+          {
+            "name": "deaths_in_sample",
+            "type": "integer",
+            "description": "Sample records with disposition \"died\" (not weighted)"
+          },
+          {
+            "name": "share_of_all_injuries",
+            "type": "number",
+            "description": "Share of all injuries"
+          },
+          {
+            "name": "motor_vehicle_share",
+            "type": "number",
+            "description": "Motor vehicle share"
+          },
+          {
+            "name": "admitted_share",
+            "type": "number",
+            "description": "Admitted share"
+          },
+          {
+            "name": "head_injury_share",
+            "type": "number",
+            "description": "Head injury share"
+          }
+        ]
+      }
+    },
+    {
+      "name": "injuries-motor-vehicle-vs-no-vehicle",
+      "path": "data/injuries-motor-vehicle-vs-no-vehicle.csv",
+      "format": "csv",
+      "description": "Bicycle injuries with and without a motor vehicle mentioned in the hospital narrative, 2015-2024. \"Motor vehicle mentioned\" means the narrative contains car, truck, vehicle, SUV, van, bus, MVC or similar. It includes collisions with parked vehicles.",
+      "sources": [
+        {
+          "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+          "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group"
+          },
+          {
+            "name": "cases_in_sample",
+            "type": "integer",
+            "description": "Hospital records in the NEISS sample behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "admitted_or_transferred_est",
+            "type": "integer",
+            "description": "Estimated visits where the patient was admitted or transferred to another hospital"
+          },
+          {
+            "name": "head_injuries_est",
+            "type": "integer",
+            "description": "Estimated visits with head as the primary body part"
+          },
+          {
+            "name": "brain_injuries_excl_concussion_est",
+            "type": "integer",
+            "description": "Estimated visits coded head + internal organ injury (brain injury other than concussion)"
+          },
+          {
+            "name": "concussions_est",
+            "type": "integer",
+            "description": "Estimated visits with concussion as the primary diagnosis"
+          },
+          {
+            "name": "fractures_est",
+            "type": "integer",
+            "description": "Estimated visits with fracture as the primary diagnosis"
+          },
+          {
+            "name": "internal_organ_injuries_est",
+            "type": "integer",
+            "description": "Estimated visits with internal organ injury as the primary diagnosis (any body part)"
+          },
+          {
+            "name": "deaths_in_sample",
+            "type": "integer",
+            "description": "Sample records with disposition \"died\" (not weighted)"
+          },
+          {
+            "name": "admitted_share",
+            "type": "number",
+            "description": "Admitted share"
+          },
+          {
+            "name": "head_injury_share",
+            "type": "number",
+            "description": "Head injury share"
+          },
+          {
+            "name": "brain_injury_share",
+            "type": "number",
+            "description": "Brain injury share"
+          },
+          {
+            "name": "fracture_share",
+            "type": "number",
+            "description": "Fracture share"
+          }
+        ]
+      }
+    },
+    {
+      "name": "injuries-by-helmet-mention",
+      "path": "data/injuries-by-helmet-mention.csv",
+      "format": "csv",
+      "description": "Bicycle injuries by helmet mention in the hospital narrative, 2015-2024. Helmet status is recorded only when hospital staff wrote it down, more often after head injuries. Treat as indicative, not as a measure of helmet effectiveness.",
+      "sources": [
+        {
+          "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+          "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group"
+          },
+          {
+            "name": "cases_in_sample",
+            "type": "integer",
+            "description": "Hospital records in the NEISS sample behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "head_injuries_est",
+            "type": "integer",
+            "description": "Estimated visits with head as the primary body part"
+          },
+          {
+            "name": "brain_injuries_excl_concussion_est",
+            "type": "integer",
+            "description": "Estimated visits coded head + internal organ injury (brain injury other than concussion)"
+          },
+          {
+            "name": "concussions_est",
+            "type": "integer",
+            "description": "Estimated visits with concussion as the primary diagnosis"
+          },
+          {
+            "name": "admitted_or_transferred_est",
+            "type": "integer",
+            "description": "Estimated visits where the patient was admitted or transferred to another hospital"
+          },
+          {
+            "name": "motor_vehicle_mentioned_est",
+            "type": "integer",
+            "description": "Estimated visits where the hospital narrative mentions a motor vehicle (keyword rule)"
+          },
+          {
+            "name": "head_injury_share",
+            "type": "number",
+            "description": "Head injury share"
+          },
+          {
+            "name": "brain_injury_share",
+            "type": "number",
+            "description": "Brain injury share"
+          },
+          {
+            "name": "admitted_share",
+            "type": "number",
+            "description": "Admitted share"
+          }
+        ]
+      }
+    },
+    {
+      "name": "injuries-other-breakdowns",
+      "path": "data/injuries-other-breakdowns.csv",
+      "format": "csv",
+      "description": "Bicycle injuries by disposition, place of injury and sex, plus door and alcohol flags, 2015-2024. Other narrative flags: The alcohol field exists from 2019.",
+      "sources": [
+        {
+          "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+          "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "cases_in_sample",
+            "type": "integer",
+            "description": "Hospital records in the NEISS sample behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "motor_vehicle_mentioned_est",
+            "type": "integer",
+            "description": "Estimated visits where the hospital narrative mentions a motor vehicle (keyword rule)"
+          },
+          {
+            "name": "share",
+            "type": "number",
+            "description": "Share of the total within the same breakdown"
+          },
+          {
+            "name": "motor_vehicle_share",
+            "type": "number",
+            "description": "Motor vehicle share"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ebike-injuries",
+      "path": "data/ebike-injuries.csv",
+      "format": "csv",
+      "description": "E-bike injuries treated in US emergency departments: 2024 (product code 5045) and 2021-2023 by keyword inside product code 3215. Keyword match for e-bike inside product code 3215 (mopeds and power-assisted cycles): Undercount: only cases whose narrative says e-bike or electric bicycle. Not comparable with the 2024 figure.",
+      "sources": [
+        {
+          "title": "CPSC National Electronic Injury Surveillance System (NEISS), 2015-2024",
+          "path": "https://www.cpsc.gov/Research--Statistics/NEISS-Injury-Data"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "integer",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "cases_in_sample",
+            "type": "integer",
+            "description": "Hospital records in the NEISS sample behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "motor_vehicle_mentioned_est",
+            "type": "integer",
+            "description": "Estimated visits where the hospital narrative mentions a motor vehicle (keyword rule)"
+          },
+          {
+            "name": "admitted_or_transferred_est",
+            "type": "integer",
+            "description": "Estimated visits where the patient was admitted or transferred to another hospital"
+          },
+          {
+            "name": "head_injuries_est",
+            "type": "integer",
+            "description": "Estimated visits with head as the primary body part"
+          },
+          {
+            "name": "fractures_est",
+            "type": "integer",
+            "description": "Estimated visits with fracture as the primary diagnosis"
+          },
+          {
+            "name": "deaths_in_sample",
+            "type": "integer",
+            "description": "Sample records with disposition \"died\" (not weighted)"
+          },
+          {
+            "name": "motor_vehicle_share",
+            "type": "number",
+            "description": "Motor vehicle share"
+          },
+          {
+            "name": "admitted_share",
+            "type": "number",
+            "description": "Admitted share"
+          },
+          {
+            "name": "head_injury_share",
+            "type": "number",
+            "description": "Head injury share"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fatalities-by-year",
+      "path": "data/fatalities-by-year.csv",
+      "format": "csv",
+      "description": "Cyclists killed in US traffic crashes, by year, 2015-2024. Person type bicyclist or other cyclist, fatal injury. Counts match NHTSA published totals (1,103 for 2024).",
+      "sources": [
+        {
+          "title": "NHTSA Fatality Analysis Reporting System (FARS), 2015-2024",
+          "path": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "cyclists_killed",
+            "type": "integer",
+            "description": "Cyclists killed"
+          },
+          {
+            "name": "hit_and_run",
+            "type": "integer",
+            "description": "Hit-and-run"
+          },
+          {
+            "name": "dark_conditions",
+            "type": "integer",
+            "description": "Dark conditions"
+          },
+          {
+            "name": "urban",
+            "type": "integer",
+            "description": "Urban"
+          },
+          {
+            "name": "hit_and_run_share",
+            "type": "number",
+            "description": "Hit-and-run share"
+          },
+          {
+            "name": "dark_share",
+            "type": "number",
+            "description": "Dark share"
+          },
+          {
+            "name": "urban_share",
+            "type": "number",
+            "description": "Urban share"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fatalities-by-state",
+      "path": "data/fatalities-by-state.csv",
+      "format": "csv",
+      "description": "Cyclists killed by state, 2015-2024.",
+      "sources": [
+        {
+          "title": "NHTSA Fatality Analysis Reporting System (FARS), 2015-2024",
+          "path": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State"
+          },
+          {
+            "name": "killed_2015_2024",
+            "type": "integer",
+            "description": "Killed 2015-2024"
+          },
+          {
+            "name": "killed_2020_2024",
+            "type": "integer",
+            "description": "Killed 2020-2024"
+          },
+          {
+            "name": "hit_and_run_2015_2024",
+            "type": "integer",
+            "description": "Hit-and-run 2015-2024"
+          },
+          {
+            "name": "share_of_us_total",
+            "type": "number",
+            "description": "Share of U.S. total"
+          },
+          {
+            "name": "hit_and_run_share",
+            "type": "number",
+            "description": "Hit-and-run share"
+          },
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank by cyclists killed 2015-2024 (1 = most)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fatalities-by-city",
+      "path": "data/fatalities-by-city.csv",
+      "format": "csv",
+      "description": "Cities with the most cyclists killed, 2015-2024. City as coded in FARS; deaths outside city limits are not included.",
+      "sources": [
+        {
+          "title": "NHTSA Fatality Analysis Reporting System (FARS), 2015-2024",
+          "path": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City"
+          },
+          {
+            "name": "killed_2015_2024",
+            "type": "integer",
+            "description": "Killed 2015-2024"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fatalities-by-crash-type",
+      "path": "data/fatalities-by-crash-type.csv",
+      "format": "csv",
+      "description": "Cyclists killed by crash group and detailed crash type, 2015-2024. Crash group: Crash typing by NHTSA coders using the pedestrian and bicycle crash typing method.",
+      "sources": [
+        {
+          "title": "NHTSA Fatality Analysis Reporting System (FARS), 2015-2024",
+          "path": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "cyclists_killed",
+            "type": "integer",
+            "description": "Cyclists killed"
+          },
+          {
+            "name": "share",
+            "type": "number",
+            "description": "Share of the total within the same breakdown"
+          }
+        ]
+      }
+    },
+    {
+      "name": "fatalities-by-crash-factor",
+      "path": "data/fatalities-by-crash-factor.csv",
+      "format": "csv",
+      "description": "Cyclists killed by location, light, road, time, age, sex, striking vehicle, hit-and-run, driver drinking, speeding, impact point and helmet use, 2015-2024.",
+      "sources": [
+        {
+          "title": "NHTSA Fatality Analysis Reporting System (FARS), 2015-2024",
+          "path": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "cyclists_killed",
+            "type": "integer",
+            "description": "Cyclists killed"
+          },
+          {
+            "name": "share",
+            "type": "number",
+            "description": "Share of the total within the same breakdown"
+          }
+        ]
+      }
+    },
+    {
+      "name": "north-carolina-crashes-by-crash-type",
+      "path": "data/north-carolina-crashes-by-crash-type.csv",
+      "format": "csv",
+      "description": "North Carolina police-reported bicycle crashes by crash group and detailed crash type, with cyclist injury severity, 2007-2025. Crash group: 17,708 police-reported bicycle crashes, each typed by researchers. Spelling variants in the source were merged.",
+      "sources": [
+        {
+          "title": "NCDOT Non-Motorist Crashes (pedestrian and bicyclist crash data), 2007-2025",
+          "path": "https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/NCDOT_NonMotoristCrashes/FeatureServer/0"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "crashes",
+            "type": "integer",
+            "description": "Crashes"
+          },
+          {
+            "name": "killed",
+            "type": "integer",
+            "description": "Cyclists killed"
+          },
+          {
+            "name": "serious_injury",
+            "type": "integer",
+            "description": "Cyclists with suspected serious injury (KABCO A)"
+          },
+          {
+            "name": "minor_injury",
+            "type": "integer",
+            "description": "Cyclists with suspected minor injury (KABCO B)"
+          },
+          {
+            "name": "possible_injury",
+            "type": "integer",
+            "description": "Cyclists with possible injury (KABCO C)"
+          },
+          {
+            "name": "no_injury",
+            "type": "integer",
+            "description": "Cyclists with no apparent injury (KABCO O)"
+          },
+          {
+            "name": "unknown",
+            "type": "integer",
+            "description": "Unknown"
+          },
+          {
+            "name": "killed_or_seriously_injured_share",
+            "type": "number",
+            "description": "Killed plus serious injury, divided by crashes"
+          },
+          {
+            "name": "share_of_all_crashes",
+            "type": "number",
+            "description": "Share of all crashes"
+          }
+        ]
+      }
+    },
+    {
+      "name": "north-carolina-crashes-by-factor",
+      "path": "data/north-carolina-crashes-by-factor.csv",
+      "format": "csv",
+      "description": "North Carolina bicycle crashes by year, location, hit-and-run, light, road, vehicle, cyclist and traffic control, with cyclist injury severity, 2007-2025.",
+      "sources": [
+        {
+          "title": "NCDOT Non-Motorist Crashes (pedestrian and bicyclist crash data), 2007-2025",
+          "path": "https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/NCDOT_NonMotoristCrashes/FeatureServer/0"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "crashes",
+            "type": "integer",
+            "description": "Crashes"
+          },
+          {
+            "name": "killed",
+            "type": "integer",
+            "description": "Cyclists killed"
+          },
+          {
+            "name": "serious_injury",
+            "type": "integer",
+            "description": "Cyclists with suspected serious injury (KABCO A)"
+          },
+          {
+            "name": "minor_injury",
+            "type": "integer",
+            "description": "Cyclists with suspected minor injury (KABCO B)"
+          },
+          {
+            "name": "possible_injury",
+            "type": "integer",
+            "description": "Cyclists with possible injury (KABCO C)"
+          },
+          {
+            "name": "no_injury",
+            "type": "integer",
+            "description": "Cyclists with no apparent injury (KABCO O)"
+          },
+          {
+            "name": "unknown",
+            "type": "integer",
+            "description": "Unknown"
+          },
+          {
+            "name": "killed_or_seriously_injured_share",
+            "type": "number",
+            "description": "Killed plus serious injury, divided by crashes"
+          },
+          {
+            "name": "share_of_all_crashes",
+            "type": "number",
+            "description": "Share of all crashes"
+          }
+        ]
+      }
+    },
+    {
+      "name": "north-carolina-crashes-by-place-and-hour",
+      "path": "data/north-carolina-crashes-by-place-and-hour.csv",
+      "format": "csv",
+      "description": "North Carolina bicycle crashes by cyclist injury severity, hour, county and city, 2007-2025.",
+      "sources": [
+        {
+          "title": "NCDOT Non-Motorist Crashes (pedestrian and bicyclist crash data), 2007-2025",
+          "path": "https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/NCDOT_NonMotoristCrashes/FeatureServer/0"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "crashes",
+            "type": "integer",
+            "description": "Crashes"
+          },
+          {
+            "name": "share",
+            "type": "number",
+            "description": "Share of the total within the same breakdown"
+          }
+        ]
+      }
+    },
+    {
+      "name": "nyc-cyclists-by-year",
+      "path": "data/nyc-cyclists-by-year.csv",
+      "format": "csv",
+      "description": "New York City: cyclists in police-reported crashes by year and outcome, 2012-2026. Person-level crash table. 2012 and 2026 are part years. \"Unspecified\" is recorded only from 2016.",
+      "sources": [
+        {
+          "title": "NYC Open Data, Motor Vehicle Collisions - Person and Crashes",
+          "path": "https://data.cityofnewyork.us/d/f55k-p6yu"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "injured",
+            "type": "integer",
+            "description": "Cyclists injured"
+          },
+          {
+            "name": "killed",
+            "type": "integer",
+            "description": "Cyclists killed"
+          },
+          {
+            "name": "not_injured_or_unspecified",
+            "type": "integer",
+            "description": "Not injured or unspecified"
+          }
+        ]
+      }
+    },
+    {
+      "name": "nyc-cyclist-details",
+      "path": "data/nyc-cyclist-details.csv",
+      "format": "csv",
+      "description": "New York City: cyclists in police-reported crashes by injured body area, complaint, age, safety equipment, sex and emotional status. Injured body area (police report): The last two rows (not applicable, not recorded) are outside the share calculation.",
+      "sources": [
+        {
+          "title": "NYC Open Data, Motor Vehicle Collisions - Person and Crashes",
+          "path": "https://data.cityofnewyork.us/d/f55k-p6yu"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "injured",
+            "type": "integer",
+            "description": "Cyclists injured"
+          },
+          {
+            "name": "killed",
+            "type": "integer",
+            "description": "Cyclists killed"
+          },
+          {
+            "name": "share_of_injured_with_a_body_area_recorded",
+            "type": "number",
+            "description": "Share of injured with a body area recorded"
+          },
+          {
+            "name": "cyclists",
+            "type": "integer",
+            "description": "Cyclists"
+          },
+          {
+            "name": "not_injured_or_unspecified",
+            "type": "integer",
+            "description": "Not injured or unspecified"
+          },
+          {
+            "name": "deaths_per_1000_injured_or_killed",
+            "type": "number",
+            "description": "Deaths per 1,000 injured or killed"
+          }
+        ]
+      }
+    },
+    {
+      "name": "nyc-crash-factors",
+      "path": "data/nyc-crash-factors.csv",
+      "format": "csv",
+      "description": "New York City: crashes with a cyclist injured or killed, by contributing factor and vehicle type of vehicle 1, April 2016 onward. Contributing factor recorded for vehicle 1: Vehicle 1 can be the bicycle. Top 24 factors.",
+      "sources": [
+        {
+          "title": "NYC Open Data, Motor Vehicle Collisions - Person and Crashes",
+          "path": "https://data.cityofnewyork.us/d/f55k-p6yu"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "crashes",
+            "type": "integer",
+            "description": "Crashes"
+          },
+          {
+            "name": "cyclists_injured",
+            "type": "integer",
+            "description": "Cyclists injured"
+          },
+          {
+            "name": "cyclists_killed",
+            "type": "integer",
+            "description": "Cyclists killed"
+          },
+          {
+            "name": "share",
+            "type": "number",
+            "description": "Share of the total within the same breakdown"
+          }
+        ]
+      }
+    },
+    {
+      "name": "nyc-crashes-by-borough-and-year",
+      "path": "data/nyc-crashes-by-borough-and-year.csv",
+      "format": "csv",
+      "description": "New York City: crashes with a cyclist injured or killed, by borough and year, April 2016 onward.",
+      "sources": [
+        {
+          "title": "NYC Open Data, Motor Vehicle Collisions - Person and Crashes",
+          "path": "https://data.cityofnewyork.us/d/f55k-p6yu"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "borough",
+            "type": "string",
+            "description": "Borough"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "crashes",
+            "type": "integer",
+            "description": "Crashes"
+          },
+          {
+            "name": "cyclists_injured",
+            "type": "integer",
+            "description": "Cyclists injured"
+          },
+          {
+            "name": "cyclists_killed",
+            "type": "integer",
+            "description": "Cyclists killed"
+          }
+        ]
+      }
+    },
+    {
+      "name": "chicago-cyclists-by-year",
+      "path": "data/chicago-cyclists-by-year.csv",
+      "format": "csv",
+      "description": "Chicago: cyclists in police-reported crashes by year and injury severity, 2015-2026. Citywide electronic reporting was phased in through 2017; 2015-2016 are partial. 2026 is a part year.",
+      "sources": [
+        {
+          "title": "Chicago Data Portal, Traffic Crashes - People and Crashes",
+          "path": "https://data.cityofchicago.org/d/u6pd-qa9d"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "cyclists",
+            "type": "integer",
+            "description": "Cyclists"
+          },
+          {
+            "name": "fatal",
+            "type": "integer",
+            "description": "Fatal"
+          },
+          {
+            "name": "incapacitating",
+            "type": "integer",
+            "description": "Incapacitating"
+          },
+          {
+            "name": "non_incapacitating",
+            "type": "integer",
+            "description": "Non-incapacitating"
+          },
+          {
+            "name": "reported_not_evident",
+            "type": "integer",
+            "description": "Reported, not evident"
+          },
+          {
+            "name": "no_indication_of_injury",
+            "type": "integer",
+            "description": "No indication of injury"
+          },
+          {
+            "name": "blank",
+            "type": "integer",
+            "description": "Blank"
+          },
+          {
+            "name": "fatal_or_incapacitating_share",
+            "type": "number",
+            "description": "Fatal plus incapacitating, divided by cyclists"
+          }
+        ]
+      }
+    },
+    {
+      "name": "chicago-cyclist-details",
+      "path": "data/chicago-cyclist-details.csv",
+      "format": "csv",
+      "description": "Chicago: cyclists in police-reported crashes by action, age, safety equipment, location, visibility and sex.",
+      "sources": [
+        {
+          "title": "Chicago Data Portal, Traffic Crashes - People and Crashes",
+          "path": "https://data.cityofchicago.org/d/u6pd-qa9d"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "cyclists",
+            "type": "integer",
+            "description": "Cyclists"
+          },
+          {
+            "name": "fatal",
+            "type": "integer",
+            "description": "Fatal"
+          },
+          {
+            "name": "incapacitating",
+            "type": "integer",
+            "description": "Incapacitating"
+          },
+          {
+            "name": "non_incapacitating",
+            "type": "integer",
+            "description": "Non-incapacitating"
+          },
+          {
+            "name": "reported_not_evident",
+            "type": "integer",
+            "description": "Reported, not evident"
+          },
+          {
+            "name": "no_indication_of_injury",
+            "type": "integer",
+            "description": "No indication of injury"
+          },
+          {
+            "name": "blank",
+            "type": "integer",
+            "description": "Blank"
+          },
+          {
+            "name": "fatal_or_incapacitating_share",
+            "type": "number",
+            "description": "Fatal plus incapacitating, divided by cyclists"
+          },
+          {
+            "name": "share",
+            "type": "number",
+            "description": "Share of the total within the same breakdown"
+          }
+        ]
+      }
+    },
+    {
+      "name": "chicago-crash-factors",
+      "path": "data/chicago-crash-factors.csv",
+      "format": "csv",
+      "description": "Chicago: crashes typed as pedalcyclist, by primary cause, hit-and-run, trafficway, light condition and hour. Hit-and-run flag: The field is mostly filled only when the answer is yes.",
+      "sources": [
+        {
+          "title": "Chicago Data Portal, Traffic Crashes - People and Crashes",
+          "path": "https://data.cityofchicago.org/d/u6pd-qa9d"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "crashes",
+            "type": "integer",
+            "description": "Crashes"
+          },
+          {
+            "name": "total_injuries",
+            "type": "integer",
+            "description": "Total injuries"
+          },
+          {
+            "name": "fatal_injuries",
+            "type": "integer",
+            "description": "Fatal injuries"
+          },
+          {
+            "name": "share",
+            "type": "number",
+            "description": "Share of the total within the same breakdown"
+          },
+          {
+            "name": "intersection_related",
+            "type": "integer",
+            "description": "Intersection-related"
+          },
+          {
+            "name": "intersection_related_share",
+            "type": "number",
+            "description": "Intersection-related share"
+          }
+        ]
+      }
+    },
+    {
+      "name": "austin-bicycle-crashes-by-year",
+      "path": "data/austin-bicycle-crashes-by-year.csv",
+      "format": "csv",
+      "description": "Austin, Texas: crashes involving a bicycle, by year, 2010-2026. 2026 is a part year.",
+      "sources": [
+        {
+          "title": "City of Austin Open Data, crash report data",
+          "path": "https://data.austintexas.gov/d/y2wy-tgr5"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year"
+          },
+          {
+            "name": "crashes",
+            "type": "integer",
+            "description": "Crashes"
+          },
+          {
+            "name": "cyclist_deaths",
+            "type": "integer",
+            "description": "Cyclist deaths"
+          },
+          {
+            "name": "cyclist_serious_injuries",
+            "type": "integer",
+            "description": "Cyclist serious injuries"
+          },
+          {
+            "name": "total_injuries_in_those_crashes",
+            "type": "integer",
+            "description": "Total injuries in those crashes"
+          }
+        ]
+      }
+    },
+    {
+      "name": "washington-dc-bicycle-crashes",
+      "path": "data/washington-dc-bicycle-crashes.csv",
+      "format": "csv",
+      "description": "Washington, DC: crashes involving a bicycle, all years in the file. Date range of the file was not confirmed.",
+      "sources": [
+        {
+          "title": "DC GIS, Crashes in DC",
+          "path": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Safety_WebMercator/MapServer/24"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "measure",
+            "type": "string",
+            "description": "Measure"
+          },
+          {
+            "name": "count",
+            "type": "integer",
+            "description": "Count"
+          }
+        ]
+      }
+    },
+    {
+      "name": "national-crash-estimates-2021",
+      "path": "data/national-crash-estimates-2021.csv",
+      "format": "csv",
+      "description": "National estimates of cyclists in police-reported crashes, 2021, by crash group, location, position, direction, light, age and hit-and-run. One year only (2021). National estimates from a sample of 1,820 cyclists in police-reported crashes; small categories are imprecise.",
+      "sources": [
+        {
+          "title": "NHTSA Crash Report Sampling System (CRSS), 2021",
+          "path": "https://www.nhtsa.gov/crash-data-systems/crash-report-sampling-system"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Group of rows (the variable the table is split by)"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Value of the breakdown variable"
+          },
+          {
+            "name": "sample_cases",
+            "type": "integer",
+            "description": "CRSS sample records behind the estimate"
+          },
+          {
+            "name": "national_estimate",
+            "type": "integer",
+            "description": "Estimated US emergency department visits (sum of NEISS national weights)"
+          },
+          {
+            "name": "killed_est",
+            "type": "integer",
+            "description": "Killed (national estimate)"
+          },
+          {
+            "name": "serious_injury_est",
+            "type": "integer",
+            "description": "Serious injury (national estimate)"
+          },
+          {
+            "name": "minor_injury_est",
+            "type": "integer",
+            "description": "Minor injury (national estimate)"
+          },
+          {
+            "name": "possible_injury_est",
+            "type": "integer",
+            "description": "Possible injury (national estimate)"
+          },
+          {
+            "name": "no_injury_est",
+            "type": "integer",
+            "description": "No injury (national estimate)"
+          },
+          {
+            "name": "unknown_est",
+            "type": "integer",
+            "description": "Unknown (national estimate)"
+          },
+          {
+            "name": "killed_or_serious_share_est",
+            "type": "number",
+            "description": "Estimated killed plus serious injury, divided by the national estimate"
+          }
+        ]
+      }
+    },
+    {
+      "name": "all-figures-long",
+      "path": "data/all-figures-long.csv",
+      "format": "csv",
+      "description": "Every figure from every CSV in one long table",
+      "schema": {
+        "fields": [
+          {
+            "name": "file",
+            "type": "string",
+            "description": "CSV file the figure comes from"
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Original data source"
+          },
+          {
+            "name": "breakdown",
+            "type": "string",
+            "description": "Table or breakdown"
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Row label"
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "description": "Column name in the source CSV"
+          },
+          {
+            "name": "value",
+            "type": "number",
+            "description": "Value"
+          }
+        ]
+      }
+    },
+    {
+      "name": "sources",
+      "path": "data/sources.csv",
+      "format": "csv",
+      "description": "Every source checked, with what is and is not included",
+      "schema": {
+        "fields": [
+          {
+            "name": "status",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "coverage_in_this_dataset",
+            "type": "string"
+          },
+          {
+            "name": "method_or_reason",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

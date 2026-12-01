@@ -1,0 +1,38 @@
+breakdown,category,crashes,cyclists_injured,cyclists_killed,share
+Contributing factor recorded for vehicle 1,Driver Inattention/Distraction,14944,15116,38,0.2838
+Contributing factor recorded for vehicle 1,Unspecified,8225,8316,43,0.1562
+Contributing factor recorded for vehicle 1,Failure to Yield Right-of-Way,6451,6507,22,0.1225
+Contributing factor recorded for vehicle 1,Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,4715,4751,35,0.0896
+Contributing factor recorded for vehicle 1,Does Not Apply,3985,4047,6,0.0757
+Contributing factor recorded for vehicle 1,Traffic Control Disregarded,2652,2670,22,0.0504
+Contributing factor recorded for vehicle 1,Passing or Lane Usage Improper,2027,2048,7,0.0385
+Contributing factor recorded for vehicle 1,Following Too Closely,1284,1305,0,0.0244
+Contributing factor recorded for vehicle 1,Turning Improperly,1035,1048,1,0.0197
+Contributing factor recorded for vehicle 1,Other Vehicular,1008,1022,4,0.0191
+Contributing factor recorded for vehicle 1,Unsafe Speed,978,990,11,0.0186
+Contributing factor recorded for vehicle 1,Driver Inexperience,833,853,3,0.0158
+Contributing factor recorded for vehicle 1,View Obstructed/Limited,790,796,1,0.015
+Contributing factor recorded for vehicle 1,Passing Too Closely,771,783,0,0.0146
+Contributing factor recorded for vehicle 1,Passenger Distraction,656,663,0,0.0125
+Contributing factor recorded for vehicle 1,Unsafe Lane Changing,496,507,1,0.0094
+Contributing factor recorded for vehicle 1,Alcohol Involvement,393,394,11,0.0075
+Contributing factor recorded for vehicle 1,Reaction to Uninvolved Vehicle,333,338,1,0.0063
+Contributing factor recorded for vehicle 1,Backing Unsafely,318,318,1,0.006
+Contributing factor recorded for vehicle 1,Aggressive Driving/Road Rage,195,197,1,0.0037
+Contributing factor recorded for vehicle 1,Pavement Slippery,171,170,2,0.0032
+Contributing factor recorded for vehicle 1,Pavement Defective,162,165,3,0.0031
+Contributing factor recorded for vehicle 1,Brakes Defective,125,128,0,0.0024
+Contributing factor recorded for vehicle 1,Obstruction/Debris,104,107,0,0.002
+Vehicle type of vehicle 1,Sedan,15678,,,
+Vehicle type of vehicle 1,Bike,13648,,,
+Vehicle type of vehicle 1,Station Wagon/Sport Utility Vehicle,13189,,,
+Vehicle type of vehicle 1,Taxi,2703,,,
+Vehicle type of vehicle 1,4 dr sedan,1630,,,
+Vehicle type of vehicle 1,Bicyclist,1301,,,
+Vehicle type of vehicle 1,E-Bike,1232,,,
+Vehicle type of vehicle 1,Pick-up Truck,830,,,
+Vehicle type of vehicle 1,Bus,498,,,
+Vehicle type of vehicle 1,Box Truck,444,,,
+Vehicle type of vehicle 1,E-Scooter,356,,,
+Vehicle type of vehicle 1,Van,330,,,
+Vehicle type of vehicle 1,Motorcycle,149,,,

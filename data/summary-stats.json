@@ -1,0 +1,64 @@
+{
+  "snapshot": "2026-11-30",
+  "version": "2026.12.01",
+  "csv_files": 27,
+  "long_rows": 4778,
+  "totals": {
+    "emergency_visits_estimate_2015_2024": 4333063,
+    "emergency_visit_records_sampled_2015_2024": 117714,
+    "cyclists_killed_2015_2024": 9535,
+    "north_carolina_crashes_2007_2025": 17708,
+    "nyc_cyclist_records_2012_2026": 83212,
+    "chicago_cyclist_records_2015_2026": 20043,
+    "ebike_emergency_visits_estimate_2024": 59608,
+    "cyclists_in_police_reported_crashes_estimate_2021": 45842
+  },
+  "headline": {
+    "injuries_2024": {
+      "national_estimate": 454008,
+      "motor_vehicle_share": 0.2234,
+      "admitted_share": 0.122,
+      "head_injury_share": 0.1573,
+      "fracture_share": 0.2554
+    },
+    "fracture_share_of_injuries": 0.2419,
+    "head_share_of_injuries": 0.1588,
+    "brain_injury_excl_concussion_visits": 439633,
+    "brain_injury_excl_concussion_admitted_share": 0.185,
+    "admitted_share_motor_vehicle": 0.1721,
+    "admitted_share_no_motor_vehicle": 0.0973,
+    "head_injury_share_helmet_noted": 0.2364,
+    "head_injury_share_no_helmet_noted": 0.3615,
+    "admitted_share_age_75_plus": 0.307,
+    "admitted_share_age_5_9": 0.0412,
+    "ebike_2024": {
+      "national_estimate": 59608,
+      "motor_vehicle_share": 0.324,
+      "admitted_share": 0.1684,
+      "head_injury_share": 0.1831
+    },
+    "cyclists_killed_by_year": {
+      "2015": 829,
+      "2016": 853,
+      "2017": 806,
+      "2018": 871,
+      "2019": 859,
+      "2020": 948,
+      "2021": 976,
+      "2022": 1117,
+      "2023": 1173,
+      "2024": 1103
+    },
+    "fatal_motorist_overtaking_share": 0.2938,
+    "fatal_hit_and_run_share": 0.2033,
+    "fatal_no_helmet_share": 0.6001,
+    "fatal_helmet_share": 0.1506,
+    "fatal_top_states": {
+      "Florida": 1767,
+      "California": 1511,
+      "Texas": 757,
+      "New York": 428,
+      "Arizona": 362
+    }
+  }
+}

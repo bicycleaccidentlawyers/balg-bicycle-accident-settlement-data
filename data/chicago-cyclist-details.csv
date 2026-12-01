@@ -1,0 +1,47 @@
+breakdown,category,cyclists,fatal,incapacitating,non_incapacitating,reported_not_evident,no_indication_of_injury,blank,fatal_or_incapacitating_share,share
+Cyclist action before the crash,WITH TRAFFIC,6556,8,485,3355,921,1787,0,0.0752,
+Cyclist action before the crash,UNKNOWN/NA,2335,20,222,866,278,949,0,0.1036,
+Cyclist action before the crash,CROSSING - WITH SIGNAL,1970,2,180,1016,320,452,0,0.0924,
+Cyclist action before the crash,OTHER ACTION,1914,1,165,906,237,605,0,0.0867,
+Cyclist action before the crash,NO ACTION,1472,1,136,708,208,419,0,0.0931,
+Cyclist action before the crash,CROSSING - AGAINST SIGNAL,1053,5,114,463,114,357,0,0.113,
+Cyclist action before the crash,CROSSING - NO CONTROLS (AT INTERSECTION),942,2,89,517,119,215,0,0.0966,
+Cyclist action before the crash,AGAINST TRAFFIC,937,1,71,434,131,300,0,0.0768,
+Cyclist action before the crash,TURNING LEFT,718,0,57,357,82,222,0,0.0794,
+Cyclist action before the crash,CROSSING - NO CONTROLS (NOT AT INTERSECTION),689,3,60,320,119,187,0,0.0914,
+Cyclist action before the crash,CROSSING - CONTROLS PRESENT (NOT AT INTERSECTION),370,0,37,185,57,91,0,0.1,
+Cyclist action before the crash,ENTER FROM DRIVE/ALLEY,315,0,26,168,29,92,0,0.0825,
+Cyclist action before the crash,TURNING RIGHT,309,1,24,153,34,97,0,0.0809,
+Cyclist action before the crash,NOT AT INTERSECTION,235,1,23,110,33,68,0,0.1021,
+Cyclist action before the crash,PARKED VEHICLE,68,0,3,26,9,30,0,0.0441,
+Cyclist action before the crash,STANDING IN ROADWAY,56,0,3,18,8,27,0,0.0536,
+Cyclist action before the crash,INTOXICATED PED/PEDAL,52,0,7,16,5,24,0,0.1346,
+Age group,0-15,1566,3,135,925,211,292,0,0.0881,
+Age group,16-24,3791,4,317,2083,560,827,0,0.0847,
+Age group,25-34,5185,3,458,2699,795,1230,0,0.0889,
+Age group,35-44,2740,7,290,1412,393,638,0,0.1084,
+Age group,45-54,1670,6,196,888,254,326,0,0.121,
+Age group,55-64,1360,9,177,726,198,250,0,0.1368,
+Age group,65+,664,7,75,384,95,103,0,0.1235,
+Safety equipment,HELMET NOT USED,11238,31,1008,5495,1571,3133,0,0.0925,
+Safety equipment,BICYCLE HELMET (PEDACYCLIST INVOLVED ONLY),5589,6,437,2785,763,1598,0,0.0793,
+Safety equipment,NONE PRESENT,1313,2,119,583,170,439,0,0.0922,
+Safety equipment,USAGE UNKNOWN,878,4,65,332,89,388,0,0.0786,
+Safety equipment,HELMET USED,842,1,68,382,99,292,0,0.0819,
+Safety equipment,OTHER / BLANK,183,1,12,63,14,91,2,0.071,
+Cyclist location,IN ROADWAY,10865,,,,,,,,0.5421
+Cyclist location,IN CROSSWALK,2645,,,,,,,,0.132
+Cyclist location,BIKE LANE,2284,,,,,,,,0.114
+Cyclist location,BIKEWAY,2152,,,,,,,,0.1074
+Cyclist location,UNKNOWN/NA,1047,,,,,,,,0.0522
+Cyclist location,NOT IN ROADWAY,647,,,,,,,,0.0323
+Cyclist location,DRIVEWAY ACCESS,242,,,,,,,,0.0121
+Cyclist location,SHOULDER,159,,,,,,,,0.0079
+Cyclist visibility,NO CONTRASTING CLOTHING,15075,,,,,,,,0.7522
+Cyclist visibility,CONTRASTING CLOTHING,2828,,,,,,,,0.1411
+Cyclist visibility,OTHER LIGHT SOURCE USED,1391,,,,,,,,0.0694
+Cyclist visibility,REFLECTIVE MATERIAL,746,,,,,,,,0.0372
+Sex,M,15640,,,,,,,,0.7803
+Sex,F,3946,,,,,,,,0.1969
+Sex,X,179,,,,,,,,0.0089
+Sex,(not recorded),278,,,,,,,,0.0139

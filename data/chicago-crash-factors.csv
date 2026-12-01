@@ -1,0 +1,69 @@
+breakdown,category,crashes,total_injuries,fatal_injuries,share,intersection_related,intersection_related_share
+Primary contributory cause,UNABLE TO DETERMINE,7472,5102,20,0.383,,
+Primary contributory cause,FAILING TO YIELD RIGHT-OF-WAY,4954,3972,7,0.2539,,
+Primary contributory cause,NOT APPLICABLE,1082,724,2,0.0555,,
+Primary contributory cause,DISREGARDING TRAFFIC SIGNALS,656,485,3,0.0336,,
+Primary contributory cause,FAILING TO REDUCE SPEED TO AVOID CRASH,632,500,4,0.0324,,
+Primary contributory cause,IMPROPER TURNING/NO SIGNAL,616,482,0,0.0316,,
+Primary contributory cause,IMPROPER OVERTAKING/PASSING,550,365,0,0.0282,,
+Primary contributory cause,DRIVING SKILLS/KNOWLEDGE/EXPERIENCE,530,374,0,0.0272,,
+Primary contributory cause,IMPROPER LANE USAGE,519,363,0,0.0266,,
+Primary contributory cause,FOLLOWING TOO CLOSELY,405,229,0,0.0208,,
+Primary contributory cause,DISREGARDING STOP SIGN,380,304,1,0.0195,,
+Primary contributory cause,"VISION OBSCURED (SIGNS, TREE LIMBS, BUILDINGS, ETC.)",343,278,1,0.0176,,
+Primary contributory cause,DRIVING ON WRONG SIDE/WRONG WAY,328,242,1,0.0168,,
+Primary contributory cause,"OPERATING VEHICLE IN ERRATIC, RECKLESS, CARELESS, NEGLIGENT OR AGGRESSIVE MANNER",213,160,1,0.0109,,
+Primary contributory cause,WEATHER,97,72,0,0.005,,
+Primary contributory cause,DISREGARDING OTHER TRAFFIC SIGNS,87,60,1,0.0045,,
+Primary contributory cause,DISTRACTION - FROM INSIDE VEHICLE,85,65,1,0.0044,,
+Primary contributory cause,DISREGARDING ROAD MARKINGS,74,57,0,0.0038,,
+Primary contributory cause,BICYCLE ADVANCING LEGALLY ON RED LIGHT,59,33,0,0.003,,
+Primary contributory cause,IMPROPER BACKING,56,40,0,0.0029,,
+Primary contributory cause,TURNING RIGHT ON RED,54,44,0,0.0028,,
+Primary contributory cause,ALL OTHER CAUSES,318,224,1,0.0163,,
+Hit-and-run flag,Y,5288,,,0.271,,
+Hit-and-run flag,N,238,,,0.0122,,
+Hit-and-run flag,(blank),13984,,,0.7168,,
+Trafficway type,NOT DIVIDED,8761,,,,2309,0.2636
+Trafficway type,DIVIDED - W/MEDIAN (NOT RAISED),3182,,,,848,0.2665
+Trafficway type,FOUR WAY,2622,,,,2011,0.767
+Trafficway type,ONE-WAY,1738,,,,425,0.2445
+Trafficway type,DIVIDED - W/MEDIAN BARRIER,584,,,,204,0.3493
+Trafficway type,T-INTERSECTION,575,,,,420,0.7304
+Trafficway type,ALLEY,483,,,,55,0.1139
+Trafficway type,OTHER,452,,,,144,0.3186
+Trafficway type,PARKING LOT,272,,,,7,0.0257
+Trafficway type,UNKNOWN,171,,,,24,0.1404
+Trafficway type,DRIVEWAY,137,,,,12,0.0876
+Trafficway type,CENTER TURN LANE,122,,,,67,0.5492
+Trafficway type,ALL OTHER TYPES,411,,,,274,0.6667
+Light condition,DAYLIGHT,14033,,,0.7193,,
+Light condition,"DARKNESS, LIGHTED ROAD",3393,,,0.1739,,
+Light condition,DUSK,661,,,0.0339,,
+Light condition,DARKNESS,642,,,0.0329,,
+Light condition,UNKNOWN,516,,,0.0264,,
+Light condition,DAWN,265,,,0.0136,,
+Hour of crash,0,206,,,0.0106,,
+Hour of crash,1,127,,,0.0065,,
+Hour of crash,2,91,,,0.0047,,
+Hour of crash,3,65,,,0.0033,,
+Hour of crash,4,57,,,0.0029,,
+Hour of crash,5,118,,,0.006,,
+Hour of crash,6,262,,,0.0134,,
+Hour of crash,7,782,,,0.0401,,
+Hour of crash,8,1038,,,0.0532,,
+Hour of crash,9,761,,,0.039,,
+Hour of crash,10,723,,,0.0371,,
+Hour of crash,11,879,,,0.0451,,
+Hour of crash,12,1023,,,0.0524,,
+Hour of crash,13,1105,,,0.0566,,
+Hour of crash,14,1296,,,0.0664,,
+Hour of crash,15,1699,,,0.0871,,
+Hour of crash,16,1824,,,0.0935,,
+Hour of crash,17,2112,,,0.1083,,
+Hour of crash,18,1703,,,0.0873,,
+Hour of crash,19,1211,,,0.0621,,
+Hour of crash,20,913,,,0.0468,,
+Hour of crash,21,684,,,0.0351,,
+Hour of crash,22,468,,,0.024,,
+Hour of crash,23,363,,,0.0186,,

@@ -1,0 +1,102 @@
+breakdown,category,cyclists_killed,share
+Crash location,Not at intersection,5935,0.6224
+Crash location,At intersection,2758,0.2893
+Crash location,Intersection-related,785,0.0823
+Crash location,Unknown,48,0.005
+Crash location,Non-trafficway,9,0.0009
+Cyclist position,Travel lane,7510,0.7876
+Cyclist position,Sidewalk / crosswalk / driveway access,1065,0.1117
+Cyclist position,Bicycle lane / paved shoulder / parking lane,756,0.0793
+Cyclist position,Unknown,136,0.0143
+Cyclist position,Other,68,0.0071
+Cyclist direction,With traffic,5986,0.6278
+Cyclist direction,Facing traffic,1443,0.1513
+Cyclist direction,Not applicable,1357,0.1423
+Cyclist direction,Unknown,749,0.0786
+Light condition,Daylight,4385,0.4599
+Light condition,Dark - lighted,2404,0.2521
+Light condition,Dark - not lighted,2163,0.2268
+Light condition,Dusk,255,0.0267
+Light condition,Dawn,173,0.0181
+Light condition,Dark - unknown lighting,104,0.0109
+Light condition,Unknown / other,51,0.0053
+Urban or rural,Urban,7564,0.7933
+Urban or rural,Rural,1931,0.2025
+Urban or rural,Unknown,40,0.0042
+Relation to junction,Non-junction,5390,0.5653
+Relation to junction,Intersection,1872,0.1963
+Relation to junction,Intersection-related,1673,0.1755
+Relation to junction,Driveway access or related,402,0.0422
+Relation to junction,Other,198,0.0208
+Road class,Principal arterial (other),3522,0.3694
+Road class,Minor arterial,2581,0.2707
+Road class,Major collector,1459,0.153
+Road class,Local,1338,0.1403
+Road class,Minor collector,284,0.0298
+Road class,"Interstate, freeway or expressway",306,0.0321
+Road class,Unknown,45,0.0047
+Time of day,00-05,1339,0.1404
+Time of day,06-09,1375,0.1442
+Time of day,10-14,1613,0.1692
+Time of day,15-17,1466,0.1537
+Time of day,18-20,2051,0.2151
+Time of day,21-23,1654,0.1735
+Time of day,Unknown,37,0.0039
+Day of week,Monday,1347,0.1413
+Day of week,Tuesday,1345,0.1411
+Day of week,Wednesday,1308,0.1372
+Day of week,Thursday,1363,0.1429
+Day of week,Friday,1470,0.1542
+Day of week,Saturday,1456,0.1527
+Day of week,Sunday,1246,0.1307
+Month,1,595,0.0624
+Month,2,556,0.0583
+Month,3,616,0.0646
+Month,4,675,0.0708
+Month,5,783,0.0821
+Month,6,922,0.0967
+Month,7,988,0.1036
+Month,8,1000,0.1049
+Month,9,1012,0.1061
+Month,10,965,0.1012
+Month,11,748,0.0784
+Month,12,675,0.0708
+Cyclist age,0-15,587,0.0616
+Cyclist age,16-24,784,0.0822
+Cyclist age,25-34,1103,0.1157
+Cyclist age,35-44,1337,0.1402
+Cyclist age,45-54,1691,0.1773
+Cyclist age,55-64,2175,0.2281
+Cyclist age,65+,1734,0.1819
+Cyclist age,Unknown,124,0.013
+Cyclist sex,Male,8225,0.8626
+Cyclist sex,Female,1235,0.1295
+Cyclist sex,Unknown,75,0.0079
+Striking vehicle,Passenger car,3171,0.3326
+Striking vehicle,Pickup,1948,0.2043
+Striking vehicle,SUV,1877,0.1969
+Striking vehicle,Van or minivan,855,0.0897
+Striking vehicle,Large truck,751,0.0788
+Striking vehicle,Unknown,738,0.0774
+Striking vehicle,Bus,86,0.009
+Striking vehicle,Motorcycle,84,0.0088
+Striking vehicle,Other,25,0.0026
+Hit-and-run (striking vehicle),No,7591,0.7961
+Hit-and-run (striking vehicle),Yes,1938,0.2033
+Hit-and-run (striking vehicle),Unknown,6,0.0006
+Driver of striking vehicle drinking,Driver had not been drinking / not reported,8751,0.9178
+Driver of striking vehicle drinking,Driver had been drinking,784,0.0822
+Speeding-related (striking vehicle),Not speeding-related,8101,0.8496
+Speeding-related (striking vehicle),Speeding-related,856,0.0898
+Speeding-related (striking vehicle),Unknown,578,0.0606
+Impact point on striking vehicle,Front (12 o'clock),7042,0.7385
+Impact point on striking vehicle,Front right (1 o'clock),577,0.0605
+Impact point on striking vehicle,Front left (11 o'clock),212,0.0222
+Impact point on striking vehicle,"Right side (2-3 o'clock, right-front)",440,0.0461
+Impact point on striking vehicle,Unknown / not reported,513,0.0538
+Impact point on striking vehicle,Other,751,0.0788
+Cyclist helmet use,No helmet,5722,0.6001
+Cyclist helmet use,Helmet,1436,0.1506
+Cyclist helmet use,Not reported or unknown,2377,0.2493
+Cyclist alcohol test results,Tested with a known result,5409,
+Cyclist alcohol test results,Result of .08 g/dL or higher,975,
